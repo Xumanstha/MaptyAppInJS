@@ -189,6 +189,75 @@ a:visited {
   color: var(--color-light--2);
 }
 
+@media (max-width: 900px) {
+  body {
+    padding: 1.5rem;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .sidebar {
+    flex-basis: auto;
+    width: 100%;
+    padding: 2.5rem 2.5rem 3rem;
+  }
+
+  .workouts {
+    height: auto;
+    max-height: 45vh;
+  }
+
+  #map {
+    width: 100%;
+    min-height: 45vh;
+    height: 45vh;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  .sidebar {
+    padding: 2rem 1.5rem 2.5rem;
+  }
+
+  .logo {
+    height: 4.4rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .workout {
+    grid-template-columns: 1fr 1fr;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .form {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    height: auto;
+  }
+
+  .form__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .form__label {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .copyright {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+  }
+}
+
 /* MAP */
 #map {
   flex: 1;
